@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PURRFECTION Records · Progressive House Evolved.</title>
+<meta name="description" content="PURRFECTION is an independent progressive house label founded by Forty Cats. Releases, artists, interviews and demo submissions.">
+<meta property="og:title" content="PURRFECTION Records">
+<meta property="og:description" content="Progressive House Evolved.">
+<meta property="og:image" content="https://purrfectionrecords.com/img/hero-banner.jpg">
+<meta property="og:url" content="https://purrfectionrecords.com/">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,sans-serif;color:#1B1A33;background:#F3E9F1;-webkit-font-smoothing:antialiased}
+a{color:#1B1A33}a:hover{color:#5B4FA0}
+img{max-width:100%}
+.bg{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;filter:blur(64px) saturate(1.1);transform:scale(1.15)}
+.bg-veil{position:fixed;inset:0;z-index:-1;background:rgba(255,255,255,.28)}
+.wrap{max-width:1240px;margin:0 auto;padding:96px 32px 0}
+h1,h2,h3,.mont{font-family:Montserrat,sans-serif}
+h2{margin:0;font-size:40px;font-weight:700;letter-spacing:-.01em}
+.eyebrow{margin:0;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.muted{color:#4A4766}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none}
+.btn-dark{background:#1B1A33;color:#fff}.btn-dark:hover{color:#fff;background:#2C2A52}
+.btn-light{background:rgba(255,255,255,.8);color:#1B1A33}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:32px}
+
+header{max-width:1240px;margin:0 auto;padding:24px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+header img{height:48px;width:auto;display:block}
+header nav{display:flex;flex-wrap:wrap;gap:28px;font-size:15px;font-weight:500}
+header nav a{text-decoration:none}
+
+.hero{padding-top:8px;display:flex;flex-direction:column;gap:20px}
+.hero-banner{width:100%;aspect-ratio:2480/520;object-fit:cover;display:block;
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 25%,#000 75%,transparent);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 25%,#000 75%,transparent);mask-composite:intersect}
+.hero-card{border-radius:28px;background:rgba(255,255,255,.45);padding:56px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px}
+.hero-text{display:flex;flex-direction:column;gap:16px;flex:1 1 560px}
+.hero h1{margin:0;font-weight:700;font-size:64px;line-height:1.05;letter-spacing:-.02em}
+.hero-text p.lead{margin:0;font-size:19px;line-height:1.5;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+
+.releases{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:40px 24px}
+.release{display:flex;flex-direction:column;gap:10px}
+.release .cover{display:block;border-radius:16px;overflow:hidden}
+.release .cover img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .3s}
+.release .cover:hover img{transform:scale(1.03)}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;background:#1B1A33;color:#fff;padding:4px 10px;border-radius:999px}
+.r-title{font-family:Montserrat,sans-serif;font-weight:700;font-size:19px;text-decoration:none}
+.r-artist{font-size:15px;color:#4A4766}.r-note{font-size:14px;color:#4A4766}
+
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center;background:rgba(255,255,255,.55);border-radius:28px;padding:32px}
+.qa img{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:20px;display:block}
+.qa-text{display:flex;flex-direction:column;gap:16px}
+.qa h3{margin:0;font-size:32px;font-weight:700;line-height:1.2}
+.qa p{margin:0;font-size:17px;line-height:1.6;color:#4A4766}
+.qa blockquote{margin:0;padding-left:20px;border-left:3px solid #1B1A33;font-family:Montserrat,sans-serif;font-size:20px;font-weight:500;line-height:1.5}
+
+.demos{border-radius:28px;background:#1B1A33;color:#fff;padding:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px}
+.demos p.lead{margin:0;font-size:18px;line-height:1.6;color:#E4E0F2}
+.btn-lilac{background:#E6DFF5;color:#1B1A33}
+.btn-outline{border:1px solid #8C86AD;color:#fff}.btn-outline:hover{color:#fff;border-color:#fff}
+.guide{flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 32px;margin-top:8px}
+.guide div{display:flex;flex-direction:column;gap:8px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18)}
+.guide h4{margin:0;font-family:Montserrat,sans-serif;font-weight:700;font-size:17px}
+.guide h4 span{color:#C9C1E8;margin-right:8px}
+.guide p{margin:0;font-size:15px;line-height:1.55;color:#E4E0F2}
+
+.played{border-top:1px solid rgba(27,26,51,.18);border-bottom:1px solid rgba(27,26,51,.18);padding:32px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:16px 32px}
+.played p.names{margin:0;font-family:Montserrat,sans-serif;font-size:24px;font-weight:500;line-height:1.5;flex:1 1 600px}
+
+.artists{margin:0;font-size:16px;line-height:1.9;color:#4A4766}
+.artists b{font-weight:600;color:#1B1A33}
+
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:48px;align-items:start}
+.about p{margin:0;font-size:18px;line-height:1.6}
+.team{display:flex;flex-direction:column;gap:16px;background:rgba(255,255,255,.55);border-radius:24px;padding:32px}
+.team p{font-size:17px;line-height:1.5}
+
+footer{max-width:1240px;margin:0 auto;padding:96px 32px 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px;font-weight:500;align-items:flex-start}
+
+@media (max-width:720px){
+ .wrap{padding:64px 20px 0}
+ header{padding:18px 20px}
+ header img{height:40px}
+ header nav{gap:10px 16px;font-size:14px}
+ .hero-card,.demos{padding:28px 22px;border-radius:22px}
+ .hero{padding-top:4px}
+ .hero h1{font-size:40px}
+ .hero-text{flex-basis:100%}
+ h2{font-size:30px}
+ .qa{padding:20px}
+ .qa h3{font-size:25px}
+ .played p.names{font-size:19px;flex-basis:100%}
+ .about,.qa{grid-template-columns:1fr}
+ .releases{grid-template-columns:1fr 1fr;gap:28px 14px}
+ .r-title{font-size:16px}
+ footer{padding:64px 20px 36px}
+}
+@media (max-width:420px){.releases{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<img class="bg" src="img/bg-banner.jpg" alt="" aria-hidden="true">
+<div class="bg-veil" aria-hidden="true"></div>
+
+<header>
+<a href="#top"><img src="img/logo.png" alt="PURRFECTION"></a>
+<nav aria-label="Main">
+<a href="#releases">Releases</a>
+<a href="#artists">Artists</a>
+<a href="#qa">Q&amp;A</a>
+<a href="#about">About</a>
+<a href="#demos">Demos</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section id="top" class="wrap hero">
+<img class="hero-banner" src="img/hero-banner.jpg" alt="PURRFECTION">
+<div class="hero-card">
+<div class="hero-text">
+<p class="eyebrow">Independent label</p>
+<h1>Progressive House Evolved.</h1>
+<p class="lead">Progressive house from artists around the world. The music comes first, whatever the name on it.</p>
+</div>
+<div class="btns">
+<a class="btn btn-dark" href="https://www.beatport.com/label/purrfection/119331" target="_blank" rel="noopener">Listen on Beatport</a>
+<a class="btn btn-light" href="https://linktr.ee/purrfectionrecords" target="_blank" rel="noopener">All platforms</a>
+</div>
+</div>
+</section>
+
+<section id="releases" class="wrap">
+<div class="row">
+<h2>Latest releases</h2>
+<a href="https://www.beatport.com/label/purrfection/119331" target="_blank" rel="noopener" style="font-weight:600;font-size:15px">All releases on Beatport</a>
+</div>
+<div class="releases">
+<!-- Each release: same link on the cover and on the title -->
+<article class="release">
+<a class="cover" href="https://go.protonradio.com/r/rl22mn0qA4kSQ" target="_blank" rel="noopener"><img src="img/purr062.jpg" alt="McKeown &amp; Bassiray – Gravitational" loading="lazy"></a>
+<span class="tag">Pre-order · Out Dec 17</span>
+<a class="r-title" href="https://go.protonradio.com/r/rl22mn0qA4kSQ" target="_blank" rel="noopener">Gravitational</a>
+<div class="r-artist">McKeown &amp; Bassiray</div>
+<div class="r-note">Incl. Juan Buitrago &amp; Michael A Remixes</div>
+</article>
+<article class="release">
+<a class="cover" href="https://go.protonradio.com/r/rl9rU-mNngoOk" target="_blank" rel="noopener"><img src="img/purr061.jpg" alt="Meline – Synergy EP" loading="lazy"></a>
+<a class="r-title" href="https://go.protonradio.com/r/rl9rU-mNngoOk" target="_blank" rel="noopener">Synergy EP</a>
+<div class="r-artist">Meline</div>
+<div class="r-note">Out now</div>
+</article>
+<article class="release">
+<a class="cover" href="https://go.protonradio.com/r/rlnKF4E1NXEuk" target="_blank" rel="noopener"><img src="img/purr060.jpg" alt="Yohai Mor – Music Is Life EP" loading="lazy"></a>
+<a class="r-title" href="https://go.protonradio.com/r/rlnKF4E1NXEuk" target="_blank" rel="noopener">Music Is Life EP</a>
+<div class="r-artist">Yohai Mor</div>
+<div class="r-note">Out now</div>
+</article>
+</div>
+</section>
+
+<section id="qa" class="wrap">
+<div class="row">
+<h2>Q&amp;A</h2>
+<span class="muted" style="font-size:15px">Conversations with the artists behind the releases</span>
+</div>
+<article class="qa">
+<img src="img/yohai-mor.jpg" alt="Yohai Mor" loading="lazy">
+<div class="qa-text">
+<span class="eyebrow muted" style="font-size:12px">Music Is Life EP · Yohai Mor</span>
+<h3>Twenty years on the dancefloor, one debut</h3>
+<p>The Budapest-based Israeli DJ talks about finally starting to produce in 2024, the story behind "Music Is Life", and the Israeli progressive sound that shaped him.</p>
+<blockquote>"It's not just a passion; it's my life."</blockquote>
+<!-- Interview page not ready yet. When it is, uncomment:
+<a class="btn btn-dark" style="align-self:flex-start" href="interviews/yohai-mor.html">Read the interview</a> -->
+</div>
+</article>
+</section>
+
+<section id="demos" class="wrap">
+<div class="demos">
+<div style="display:flex;flex-direction:column;gap:12px;flex:1 1 480px">
+<h2>Send us your music</h2>
+<p class="lead">Progressive house, unreleased tracks only. Please read the guide below before you send.</p>
+</div>
+<div class="btns">
+<!-- Demmo link not added yet. When it is, uncomment:
+<a class="btn btn-lilac" href="DEMMO-LINK" target="_blank" rel="noopener">Send via Demmo</a> -->
+<a class="btn btn-lilac" href="mailto:info@purrfectionrecords.com?subject=Demo%20submission">Email the label</a>
+</div>
+<div class="guide">
+<div><h4><span>01</span>Introduce yourself</h4><p>Your real name and artist alias. One sentence is enough, no biography or social links needed.</p></div>
+<div><h4><span>02</span>Match the label's sound</h4><p>Listen to our releases first and make sure your track fits the PURRFECTION sound.</p></div>
+<div><h4><span>03</span>Use Demmo</h4><p>Demmo is the best way to reach us. Sending by email? A private SoundCloud playlist with downloads enabled works best. Dropbox or Google Drive are fine too, but please no WeTransfer: those links expire too quickly.</p></div>
+<div><h4><span>04</span>Name your files</h4><p>Artist Name – Track Title. It keeps things clear and organized.</p></div>
+<div><h4><span>05</span>One label at a time</h4><p>Please don't send the same demo to several labels at once.</p></div>
+<div><h4><span>06</span>Demo quality</h4><p>The demo should already sound polished. After signing we'll ask for a premaster for the final master.</p></div>
+<div><h4><span>07</span>Follow up once</h4><p>No reply in 2 weeks? Send a polite reminder. Still nothing a week later, you're free to send the track elsewhere.</p></div>
+<div><h4><span>08</span>Keep it in one thread</h4><p>Reply in the same email thread so we can follow the whole conversation.</p></div>
+</div>
+</div>
+</section>
+
+<section class="wrap">
+<div class="played">
+<p class="eyebrow muted">Played by</p>
+<p class="names">Lane 8 · Hernán Cattáneo · Paul Thomas · Blake Jarrell · Gai Barone · Madison Palmer and more</p>
+</div>
+</section>
+
+<section id="artists" class="wrap">
+<h2 style="margin-bottom:12px">Artists &amp; remixers</h2>
+<p class="muted" style="margin:0 0 24px;font-size:17px;line-height:1.6;max-width:720px">Everyone who has released on PURRFECTION and PURRFECTION DEEP. Thank you for the music.</p>
+<p class="artists">A-JAY (SL) · Abaze · Abity · Agustin Bertolotti · <b>Alan Cerra</b> · Aler · ALPHA21 · <b>Aman Anand</b> · Andrés Moris · Anton Borin (RU) · <b>Anton MAKe</b> · AOVA · Ariel Stamile · ARJ (IR) · Atique · B.I.G (AR) · Benja Molina · Berdu · BRVNOV · Carlos Bacchus · Casnik · <b>Cendryma</b> · Chaguri · Chaum · Checo Cotela · Chelakhov · Chicato · <b>Chris Micali</b> · Ciro Riveiro · Cumele · D-Mice · Daham · Danae (NL) · Dave Deland · DEZ (AR) · <b>Digital Mess</b> · <b>DJ Ruby</b> · <b>Dowden</b> · <b>DP-6</b> · Dublew · <b>EANP</b> · <b>Eichenbaum</b> · Elliot Moriarty · Emmanuel Dip · Enzo Lautaro · Enzo Vood · <b>Ewan Rill</b> · Exile (AR) · <b>Fabri Lopez</b> · Facundo Ignacio · Federico Barga · Federico Epis · <b>Forty Cats</b> · <b>Fran Garay</b> · FRANBRO · Frank Savio · <b>Freedo Mosho</b> · Gero Pellizzon · Glamour's Joint · Gleb Rubens · Gonzalo Cotroneo · goodkidd · Gowzer · <b>HAFT</b> · HAYAN (PK) · HeartWerk · Hello Shadow · Hernán del Azar · <b>Hobin Rude</b> · IAELL · IGCIØ · Ignacio Hernández · Ignacio Ravagnan · Ivan Fernandez (AR) · Joaquín Salmain · Juan Buitrago · Kandar · KAZKO · <b>Kebin Van Reeken</b> · Kenzo (SL) · Kris Dur · Kvint · <b>Kyotto</b> · <b>Larsh</b> · Lean Robotti · Leandro Murua · Leo Santini (CA) · Leonardo Britto · Lila Rose (UY) · LR · Luca Pannunzio · Lucho Bragagnolo · Luciano Ficarra · <b>Luis Damora</b> · Manu (NL) · <b>Marcos Fornari</b> · Marcos Vidou · Mareveg · Martin Di Sciascio · Matias Gauna · Matias Vega · Matt Oliver · <b>McKeown &amp; Bassiray</b> · Meeting Molly · Meline · <b>Michael A</b> · Michael Anthony · MiekeJames · <b>Mike Kohl</b> · Mind Echoes · Montw · <b>MoodFreak</b> · Mr. Mojo (DE) · Muuk' · Neuralis · Nicolas Giordano · Nikhila Hashen · Niko Ava · Nikola Jovanovic · <b>NOIYSE PROJECT</b> · <b>Not Demure</b> · Proluction · <b>Redspace</b> · Return To Saturn · Rfaraz · RNDØM · Rudra · Sam Borski · Sebas Ramos · Sebastián Castellano · Seycel · ShemoW · SHERRNX · SHYRO · Sistersweet · Soulmade (AR) · SPYRO (SL) · STEREO MUNK · <b>Subandrio</b> · Tato Seco · Teleport-X · TEO (SL) · <b>The Wash</b> · THMS · Tirso Enriquez · Tobi Amuchastegui · Tomek · unknown joys · Unusual Soul · VegaZ SL · <b>Weird Sounding Dude</b> · Yohai Mor · YOMAL · Yonsh · Yvin Sinna · <b>Zaleski</b> · <b>Zehv</b></p>
+</section>
+
+<section id="about" class="wrap about">
+<div style="display:flex;flex-direction:column;gap:20px">
+<h2>About</h2>
+<p>PURRFECTION is an independent progressive house label founded by DJ and producer Forty Cats. We sign music for how it sounds, whatever the name on it.</p>
+<p>We work with our artists like a family: honest communication, careful promo and long-term relationships. Deeper, slower sounds live on our imprint, PURRFECTION DEEP.</p>
+</div>
+<div class="team">
+<p class="eyebrow muted">The team behind the releases</p>
+<p><span class="muted">Mastering</span><br><a href="https://am-mastering.com" target="_blank" rel="noopener" style="font-weight:600">Anton MAKe</a></p>
+<p><span class="muted">Design</span><br>Forty Cats, Mikhail Alekseev</p>
+<p><span class="muted">Artwork backgrounds</span><br><a href="https://unsplash.com/@maxberg" target="_blank" rel="noopener" style="font-weight:600">Maxim Berg</a></p>
+</div>
+</section>
+</main>
+
+<footer id="contact">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span class="mont" style="font-weight:500;font-size:19px;letter-spacing:.14em">PURRFECTION</span>
+<a href="mailto:info@purrfectionrecords.com" class="muted" style="font-size:15px;text-decoration:none">info@purrfectionrecords.com</a>
+<span class="muted" style="font-size:14px">Est. 2024 · ℗ 2026 PURRFECTION · PURRFECTION DEEP</span>
+</div>
+<nav aria-label="Listen and follow">
+<a href="https://www.beatport.com/label/purrfection/119331" target="_blank" rel="noopener">Beatport</a>
+<a href="https://purrfection.bandcamp.com" target="_blank" rel="noopener">Bandcamp</a>
+<a href="https://soundcloud.com/purrfectionrecords" target="_blank" rel="noopener">SoundCloud</a>
+<a href="https://instagram.com/purrfectionrec" target="_blank" rel="noopener">Instagram</a>
+<a href="https://linktr.ee/purrfectionrecords" target="_blank" rel="noopener">Linktree</a>
+</nav>
+</footer>
+</body>
+</html>
